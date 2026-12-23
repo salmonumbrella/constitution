@@ -1,11 +1,38 @@
-# Clanker Constitution
+<h1 align="center">Clanker Constitution</h1>
 
-The Clanker Constitution defines concise default operating principles for coding
-agents. Direct user instructions and more specific repository instructions
-override it.
+<p align="center">
+  <a href="https://github.com/kenn-io/constitution/releases/latest"><img src="https://img.shields.io/github/v/release/kenn-io/constitution?label=Release" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg" alt="License: CC BY 4.0"></a>
+  <a href="CONSTITUTION.md"><img src="https://img.shields.io/badge/Docs-CONSTITUTION.md-blue" alt="Docs"></a>
+  <a href="https://discord.gg/fDnmxB8Wkq"><img src="https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&amp;logoColor=white" alt="Discord"></a>
+</p>
 
-The current release is
+<p align="center">
+  <a href="CONSTITUTION.md">Read the Constitution</a> ·
+  <a href="#use-it-globally">Setup Guide</a> ·
+  <a href="https://github.com/kenn-io/constitution/releases">Releases</a>
+</p>
+
+**Concise default operating principles for coding agents.**
+
+The Clanker Constitution is one Markdown file,
+[`CONSTITUTION.md`](CONSTITUTION.md), that tells coding agents how to work: what
+they may do without asking, when to stop, and how to check and report their
+work. Direct user instructions and more specific repository instructions
+override it. The current release is
 [`v2026.11.30`](https://github.com/kenn-io/constitution/releases/tag/v2026.11.30).
+
+## What you can do
+
+- **Set defaults for every project.** Link one checkout into your global Codex
+  and Claude Code instructions. See [Use it globally](#use-it-globally).
+- **Pin a version in a repository.** Commit a copy from a release tag and update
+  it through pull requests. See
+  [Use it in a repository](#use-it-in-a-repository).
+- **Override it where you need to.** Your own instructions and a repository's
+  more specific ones take precedence.
+- **Adapt it.** Share or modify it under CC BY 4.0, keeping the attribution and
+  identifying your changes.
 
 ## Use it globally
 
